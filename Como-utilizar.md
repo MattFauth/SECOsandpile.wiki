@@ -4,7 +4,7 @@
 O Modelo “Pilha de Areia” pode ser representado por pequenas pilhas de areia, onde quanto mais se adiciona areia, mais facilmente acontecem deslizamentos. Este modelo é um exemplo de sistema complexo, é um sistema que possui pequenas partes interagindo entre si e que possuem propriedades análogas.
 
 
-# **Como Funciona a ferramenta?**
+# **Como Funciona a ferramenta? (Básico)**
 
 Em passos simples, o funcionamento básico da ferramenta é como segue:
 
